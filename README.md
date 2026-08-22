@@ -1,8 +1,10 @@
 # Aviv Nofar 👋
 
-IT Professional | Cyber Security Student | AI Application developer | AI Automation Builder  
+Digital Marketing | IT Professional | Cyber Security Student | AI Application developer | AI Automation Builder  
 
 ### 🌐 Web Applications & Client Projects
+
+* **Main Website: https://avivnofar.com/
 
 * **[DATA CENTER (IT CLAUDE) 🔗](https://avivnofar.github.io/data-center)**
   A web application hosted on Vercel, built using Claude Code. It serves as an intelligent tool featuring a rich database specifically designed for IT professionals.
